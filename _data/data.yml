@@ -12,17 +12,16 @@ sidebar:
     github: Sunjuhyeong
 
     interests:
-      - item: Game AI
-      - item: Computer Vision
       - item: Multimodal LLMs
-      - item: Audio-Visual Learning
+      - item: World Models
+      - item: Game AI
 
     pdf: assets/resume/Juhyeong_Seon_Resume.pdf
 
 career-profile:
     title: Profile
     summary: |
-      I am Juhyeong Seon (선주형), an AI researcher at KRAFTON AI, focusing on game AI, computer vision, and multimodal large language models (MLLMs).
+      I am Juhyeong Seon (선주형), an AI researcher at KRAFTON AI, focusing on multimodal large language models (MLLMs), world models, and game AI.
       I received my M.S. and B.S. degrees in Computer Science from the School of Computing at KAIST.
 
 experiences:
@@ -30,11 +29,11 @@ experiences:
       time: Aug 2024 – Present
       company: KRAFTON AI, Seoul, South Korea
       details: |
-          Research and development in game AI, computer vision, and multimodal LLMs.
+          Research and development in multimodal LLMs, world models, and game AI.
 
           **Selected projects**
 
-          - **inZOI – AI Building:** Contributed to the AI-powered building feature for inZOI, KRAFTON's life simulation game.
+          - **inZOI – AI Build:** **Product Owner (PO)** for an AI-powered construction feature that automatically generated buildings from natural-language descriptions and specified room counts. Released as an experimental feature in v0.4.0 (October 2025). [Steam launch notes](https://steamcommunity.com/games/2456740/announcements/detail/563639088757866504) · [Steam feature update](https://steamcommunity.com/games/2456740/announcements/detail/529871515827568662) · [TwistedVoxel](https://twistedvoxel.com/inzoi-update-v0-4-0-halloween-seasonal-events-ghost-play-mentality-system-overhaul-and-major-gameplay-improvements/) · [SportsWorld (KR)](https://www.sportsworldi.com/newsView/20250319507843).
           - **[Raon-VisionEncoder](https://huggingface.co/KRAFTON/Raon-VisionEncoder):** Contributed to KRAFTON's open-weight 1.14B-parameter vision-language foundation model for image and text feature extraction, zero-shot image classification, and image-text retrieval.
 
     - role: Research Intern
