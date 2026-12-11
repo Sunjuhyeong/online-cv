@@ -1,167 +1,109 @@
-#
-# Be aware that even a small syntax error here can lead to failures in output.
-#
+# Update the online CV content in this file.
 
 sidebar:
-    about: False # set to False or comment line if you want to remove the "how to use?" in the sidebar
-    education: False # set to False if you want education in main section instead of in sidebar
+    about: False
+    education: False
 
-    # Profile information
-    name: Ju-hyeong Seon
-    tagline: AI Researcher in Krafton
-    avatar: profile1.jpg  #place a 100x100 picture inside /assets/images/ folder and provide the name of the file below
+    name: Juhyeong Seon
+    tagline: AI Researcher at KRAFTON AI
+    avatar: profile1.jpg
 
-    # Sidebar links
     email: munuwazzi@kaist.ac.kr
-    # email: munuwazzi@gmail.com
-    phone: 
-    website: #do not add http://
-    linkedin:
-    xing:
     github: Sunjuhyeong
-    #kaggle: munuwazzi
-    telegram: # add your nickname without '@' sign
-    gitlab:
-    bitbucket:
-    twitter: 
-    stack-overflow: # 15681688/seon-juhyeong # Number/Username, e.g. 123456/alandoe
-    codewars:
-    goodreads: # Number-Username, e.g. 123456-alandoe
-    pdf: # http://www.africau.edu/images/default/sample.pdf
-
-    languages:
 
     interests:
-      - item: Audio-Visual Learning
+      - item: Game AI
       - item: Computer Vision
-      - item: Deep Learning
-      - item: Android
+      - item: Multimodal LLMs
+      - item: Audio-Visual Learning
+
+    pdf: assets/resume/Juhyeong_Seon_Resume.pdf
 
 career-profile:
-    title: Career Profile
+    title: Profile
     summary: |
-      <big>Hello, I am Juhyeong Seon (선주형) and an AI researcher in Krafton.
-      I received my master and undergraduate degree from School of Computing, KAIST.
-      I'm highly interested in the research field of computer vision and audio processing. </big>
-      
+      I am Juhyeong Seon (선주형), an AI researcher at KRAFTON AI, focusing on game AI, computer vision, and multimodal large language models (MLLMs).
+      I received my M.S. and B.S. degrees in Computer Science from the School of Computing at KAIST.
+
+experiences:
+    - role: AI Researcher
+      time: Aug 2024 – Present
+      company: KRAFTON AI, Seoul, South Korea
+      details: |
+          Research and development in game AI, computer vision, and multimodal LLMs.
+
+          **Selected projects**
+
+          - **inZOI – AI Building:** Contributed to the AI-powered building feature for inZOI, KRAFTON's life simulation game.
+          - **[Raon-VisionEncoder](https://huggingface.co/KRAFTON/Raon-VisionEncoder):** Contributed to KRAFTON's open-weight 1.14B-parameter vision-language foundation model for image and text feature extraction, zero-shot image classification, and image-text retrieval.
+
+    - role: Research Intern
+      time: Sep 2021 – Aug 2022
+      company: SGVR Lab, KAIST School of Computing, Daejeon
+      details: |
+          - Image retrieval
+
+    - role: Research Intern
+      time: Jan – Feb 2021
+      company: Human-Robot Interaction Lab, ETRI, Daejeon
+      details: |
+          - Real-time robot vision data processing
+          - Embedded systems engineering
+
+    - role: Teaching Assistant (Discrete Mathematics)
+      time: Feb – Jun 2023
+      company: KAIST School of Computing
+
+    - role: Teaching Assistant (Programming Basics)
+      time: Feb – Mar 2022
+      company: KAIST SW Education Center
+
 education:
     - degree: M.S. in Computer Science
       university: KAIST
-      time: 2022 Aug - 2024 Aug
+      time: Aug 2022 – Aug 2024
       details: |
-        - GPA: 4.25 / 4.3
+        - GPA: 4.25 / 4.30
         - Advisor: Prof. Sung-Eui Yoon
-        - OK Bae Jeong Scholarship Student
+        - OK Bae Jeong Scholarship
 
-    - degree: Undergraduate in Computer Science
+    - degree: B.S. in Computer Science
       university: KAIST
-      time: 2018 Feb - 2022 Aug
+      time: Feb 2018 – Aug 2022
       details: |
-          - GPA: 3.76 / 4.3
-          - Cum Laude
-          - Dean's List in 2021 Spring
-          - Dean's List in 2021 Fall
-          - KAIST Imdang Scholarship Student in 2021
-          - KAIST SoC. Odysseus Scholarship Student
-          - TOEIC 920 (in 2019)
+        - GPA: 3.76 / 4.30, cum laude
+        - Dean's List (Spring and Fall 2021)
+        - KAIST Imdang Scholarship (2021)
+        - KAIST School of Computing Odysseus Scholarship
+        - TOEIC 920 (2019)
 
 publications:
-    title: Publications
-    # intro: |
-      # You can list your publications in this section. Lorem ipsum dolor sit
-      # amet, consectetur adipiscing elit. Vestibulum et ligula in nunc
-      # bibendum fringilla a eu lectus.
+    title: Selected Publications
     papers:
+      - title: "Every Dog Has Its Day, Probably: A Balanced Synthetic Benchmark and Probabilistic Modeling for 3D Dog Pose Estimation"
+        link: "https://eccv.ecva.net/virtual/2026/poster/5296"
+        authors: Joo Young Choi, Wonkwang Lee, Juhyeong Seon, and Gunhee Kim.
+        conference: ECCV 2026
+
       - title: Regularizing Dynamic Radiance Fields with Kinematic Fields
-        # link: ""
-        authors: Woobin Im, Geonho Cha, Sebin Lee, Juhyeong Seon, Jumin Lee, Dongyoon Wee, and Sung-Eui Yoon.
-        conference: ECCV 2024 
-      
+        link: "https://arxiv.org/abs/2407.14059"
+        authors: Woobin Im, Geonho Cha, Sebin Lee, Jumin Lee, Juhyeong Seon, Dongyoon Wee, and Sung-Eui Yoon.
+        conference: ECCV 2024
+
       - title: Extending Segment Anything Model into Auditory and Temporal Dimensions for Audio-Visual Segmentation
         link: "https://arxiv.org/abs/2406.06163"
         authors: Juhyeong Seon, Woobin Im, Sebin Lee, Jumin Lee, and Sung-Eui Yoon.
-        conference: ICIP 2024 
-      
-      - title: SemCity - Semantic Scene Generation with Triplane Diffusion
+        conference: ICIP 2024
+
+      - title: "SemCity: Semantic Scene Generation with Triplane Diffusion"
         link: "https://sglab.kaist.ac.kr/SemCity/"
         authors: Jumin Lee*, Sebin Lee*, Changho Jo, Woobin Im, Juhyeong Seon, and Sung-Eui Yoon.
         conference: CVPR 2024
 
-      - title: Topological Verification for Image Retrieval without Fine-tuning
+      - title: Topological RANSAC for instance verification and retrieval without fine-tuning
         link: "https://arxiv.org/abs/2310.06486"
-        authors: Guoyuan An, Juhyeong Seon, Inkyu An, Yuchi Huo, and Sung-Eui Yoon
+        authors: Guoyuan An, Juhyeong Seon, Inkyu An, Yuchi Huo, and Sung-Eui Yoon.
         conference: NeurIPS 2023
-
-      - title: Class-Aware Contrastive Learning for Improving Performance of Sound Source Localization Model in Videos
-        authors: Ju-hyeong Seon, Jaeyoon Kim, Joo Young Kim, Young Joo Lee, Hyekyung Han, and Sung-Eui Yoon
-        conference: KTCP 2023
-
-      - title: Empirical Analysis of the Effects of Image Backgrounds in Deep Metric Learning (Outstanding paper in undergraduate)
-        authors: Ju-hyeong Seon, Guoyuan An, and Sung-Eui Yoon
-        conference: KCC 2022
-
-
-experiences:
-    - role: AI Researcher
-      time: 2024.08 - current
-      company: KAIST SoC, SGVR Lab, Daejeon
-      # details: |
-    
-    - role: Research Internship
-      time: 2021.09 - 2022.08
-      company: KAIST SoC, SGVR Lab, Daejeon
-      details: |
-          - Deep Metric Learning
-          - Image Retrieval
-
-    - role: Research Internship
-      time: 2021.01 - 02
-      company: ETRI Human-Robot Interaction Lab, Daejeon
-      details: |
-          - Real-time robot vision data processing
-          - Android UX/UI Designer of Robot Interface
-          - Embedded System Engineering
-
-    - role: Teaching Assistant (Discrete Mathematics)  
-      time: 2023.02 - 06
-      company: KAIST SoC
-
-    - role: Teaching Assistant (Programming Basics)  
-      time: 2022.02 - 03
-      company: KAIST SW Education Center
-
-    # - role: Reserach Internship  
-    #   time: 2021.09 - 2022.06
-    #   company: KAIST SGVR Lab of Prof.Sung-Eui Yoon, Daejeon 
-    #   details: |
-    #       - Studying Image Retrieval and Deep Metric Leanring.   
-
-# projects:
-#     title: Projects
-#     # intro: >
-#     assignments:
-#       - title: <a href="https://github.com/Sunjuhyeong/ViTGAN" target="_blank" rel="nofollow">ViTGAN</a>
-#         tagline: "Implementation of ViTGAN: Training GANs with Vision Transformers, Kwonjoon Lee, et al (Pytorch)"  
-
-#       - title: <a href="https://github.com/seo3650/audioStyleTrasnfer_web" target="_blank" rel="nofollow">Voice is all you need!</a>
-#         tagline: "Webpage for converting singer of songs via StarGAN (Python)"
-                  
-#       - title: <a href="https://github.com/JumpingCar/JumpingCar" target="_blank" rel="nofollow">JumpingCar</a>
-#         tagline: "Toy project about Game A.I. & Reinforcement Learning (TypeScript)" 
-
-#       - title: <a href="https://github.com/Sunjuhyeong/Camera-Roll-Android-App/tree/face" target="_blank" rel="nofollow">Searchable Gallery</a>
-#         tagline: "Image Retrieval App via Azure's vision & Face API (Android)"
-
-#       - title: <a href="https://github.com/CS473-studyo/studyo-front" target="_blank" rel="nofollow">Studyo</a>
-#         tagline: "Webpage for supporting the class Activity (JavaScript)"
-      
-# skills:
-#     title: Skills
-
-#     toolset:
-#       - name: Fluent - Python, Pytorch, Java (Android)
-      
-#       - name: Experienced - C/C++, matlab, JavaScript 
 
 footer: >
     This template is designed by <a href="http://themes.3rdwavemedia.com" target="_blank" rel="nofollow">Xiaoying Riley</a>

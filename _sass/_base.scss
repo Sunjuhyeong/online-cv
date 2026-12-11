@@ -176,8 +176,10 @@ p {
         }
     }
     .upper-row {
-        position: relative;
-        overflow: hidden;
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 12px;
         margin-bottom: 2px;
     }
     .job-title, .degree {
@@ -188,9 +190,7 @@ p {
         font-weight: 500;
     }
     .time {
-        position: absolute;
-        right: 0;
-        top: 0;
+        flex: 0 0 auto;
         color: $text-grey;
     }
     .company, .university {
