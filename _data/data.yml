@@ -36,11 +36,11 @@ experiences:
           - **inZOI – AI Build:** **Product Owner (PO)** for an AI-powered construction feature that automatically generated buildings from natural-language descriptions and specified room counts. Released as an experimental feature in v0.4.0 (October 2025). [Steam launch notes](https://steamcommunity.com/games/2456740/announcements/detail/563639088757866504) · [Steam feature update](https://steamcommunity.com/games/2456740/announcements/detail/529871515827568662) · [TwistedVoxel](https://twistedvoxel.com/inzoi-update-v0-4-0-halloween-seasonal-events-ghost-play-mentality-system-overhaul-and-major-gameplay-improvements/) · [SportsWorld (KR)](https://www.sportsworldi.com/newsView/20250319507843).
           - **[Raon-VisionEncoder](https://huggingface.co/KRAFTON/Raon-VisionEncoder):** Contributed to KRAFTON's open-weight 1.14B-parameter vision-language foundation model for image and text feature extraction, zero-shot image classification, and image-text retrieval.
 
-    - role: Research Intern
-      time: Sep 2021 – Aug 2022
+    - role: Graduate Researcher (M.S.)
+      time: Aug 2022 – Aug 2024
       company: SGVR Lab, KAIST School of Computing, Daejeon
       details: |
-          - Image retrieval
+          - Research on audio-visual learning, computer vision, and image retrieval
 
     - role: Research Intern
       time: Jan – Feb 2021
@@ -48,14 +48,6 @@ experiences:
       details: |
           - Real-time robot vision data processing
           - Embedded systems engineering
-
-    - role: Teaching Assistant (Discrete Mathematics)
-      time: Feb – Jun 2023
-      company: KAIST School of Computing
-
-    - role: Teaching Assistant (Programming Basics)
-      time: Feb – Mar 2022
-      company: KAIST SW Education Center
 
 education:
     - degree: M.S. in Computer Science
